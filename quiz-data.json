@@ -1,0 +1,918 @@
+{
+  "unit1": [
+    {
+      "type": "mcq",
+      "q": "Which programming paradigm focuses on objects?",
+      "options": [
+        "Procedural Programming",
+        "Object-Oriented Programming",
+        "Functional Programming",
+        "Logic Programming"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT an OOP feature?",
+      "options": [
+        "Encapsulation",
+        "Inheritance",
+        "Polymorphism",
+        "Flowchart"
+      ],
+      "answer": 3
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to define a namespace in C++?",
+      "options": [
+        "package",
+        "namespace",
+        "import",
+        "using"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function is the entry point of every C++ program?",
+      "options": [
+        "start()",
+        "begin()",
+        "main()",
+        "init()"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which header file is commonly used for input and output in C++?",
+      "options": [
+        "stdio.h",
+        "iostream",
+        "conio.h",
+        "math.h"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is used for extraction (input)?",
+      "options": [
+        "<<",
+        ">>",
+        "==",
+        "&&"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is used for insertion (output)?",
+      "options": [
+        "<<",
+        ">>",
+        "=",
+        "%"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a valid identifier?",
+      "options": [
+        "2num",
+        "total_marks",
+        "float",
+        "my-name"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which data type stores decimal values?",
+      "options": [
+        "int",
+        "char",
+        "float",
+        "bool"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator returns the remainder?",
+      "options": [
+        "/",
+        "%",
+        "*",
+        "+"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator has the highest precedence?",
+      "options": [
+        "+",
+        "*",
+        "=",
+        "&&"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement is used for decision making?",
+      "options": [
+        "while",
+        "for",
+        "if",
+        "do-while"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which loop always executes at least once?",
+      "options": [
+        "for",
+        "while",
+        "do-while",
+        "None"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword exits a loop immediately?",
+      "options": [
+        "stop",
+        "break",
+        "continue",
+        "exit"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword skips the current iteration?",
+      "options": [
+        "break",
+        "stop",
+        "continue",
+        "goto"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is used for logical AND?",
+      "options": [
+        "&",
+        "&&",
+        "||",
+        "!"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is a relational operator?",
+      "options": [
+        "&&",
+        "+",
+        ">=",
+        "%"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which conversion is performed automatically by the compiler?",
+      "options": [
+        "Explicit",
+        "Manual",
+        "Implicit",
+        "Static"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement brings the standard namespace into scope?",
+      "options": [
+        "using namespace std;",
+        "import std;",
+        "include std;",
+        "namespace using;"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is NOT a loop?",
+      "options": [
+        "for",
+        "while",
+        "switch",
+        "do-while"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "tf",
+      "q": "OOP improves code reusability.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tf",
+      "q": "C++ is only a procedural programming language.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tf",
+      "q": "Variable names cannot start with a number.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tf",
+      "q": "switch can be used for decision making.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tf",
+      "q": "continue terminates the entire program.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "fill",
+      "q": "The entry point of a C++ program is __________.",
+      "answerText": "main()"
+    },
+    {
+      "type": "fill",
+      "q": "The keyword used to declare a namespace is __________.",
+      "answerText": "namespace"
+    },
+    {
+      "type": "fill",
+      "q": "The operator used to obtain the remainder is __________.",
+      "answerText": "%"
+    },
+    {
+      "type": "fill",
+      "q": "The loop that executes at least once is __________.",
+      "answerText": "do-while"
+    },
+    {
+      "type": "fill",
+      "q": "Automatic type conversion is called __________ conversion.",
+      "answerText": "Implicit"
+    }
+  ],
+  "unit2": [
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to define a class in C++?",
+      "options": [
+        "object",
+        "class",
+        "struct",
+        "new"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "An object is:",
+      "options": [
+        "A function",
+        "An instance of a class",
+        "A variable",
+        "A data type"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which access specifier allows members to be accessed from anywhere?",
+      "options": [
+        "private",
+        "protected",
+        "public",
+        "friend"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "What is the default access specifier in a C++ class?",
+      "options": [
+        "public",
+        "private",
+        "protected",
+        "friend"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is used to access members of an object?",
+      "options": [
+        "->",
+        ".",
+        "::",
+        "*"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function is automatically called when an object is created?",
+      "options": [
+        "Destructor",
+        "Constructor",
+        "Main",
+        "Friend function"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "A constructor has:",
+      "options": [
+        "Return type int",
+        "Return type void",
+        "No return type",
+        "Return type float"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which constructor takes no arguments?",
+      "options": [
+        "Parameterized constructor",
+        "Copy constructor",
+        "Default constructor",
+        "Friend constructor"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which constructor initializes an object using another object?",
+      "options": [
+        "Default constructor",
+        "Copy constructor",
+        "Destructor",
+        "Inline constructor"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "A destructor is preceded by which symbol?",
+      "options": [
+        "#",
+        "@",
+        "~",
+        "$"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "How many destructors can a class have?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Unlimited"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to define an inline function?",
+      "options": [
+        "static",
+        "inline",
+        "virtual",
+        "friend"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "An inline function is mainly used to:",
+      "options": [
+        "Increase memory usage",
+        "Reduce function call overhead",
+        "Delete objects",
+        "Create arrays"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to declare a friend function?",
+      "options": [
+        "inline",
+        "friend",
+        "public",
+        "static"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "A friend function can access:",
+      "options": [
+        "Only public members",
+        "Only protected members",
+        "Private and protected members",
+        "Only static members"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Static data members are:",
+      "options": [
+        "Created separately for each object",
+        "Shared by all objects",
+        "Local to functions",
+        "Constant"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is used for a static member?",
+      "options": [
+        "inline",
+        "class",
+        "static",
+        "friend"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Static member functions can access:",
+      "options": [
+        "Only non-static members",
+        "Only static members",
+        "All private members directly",
+        "Local variables only"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function is called automatically when an object is destroyed?",
+      "options": [
+        "Constructor",
+        "Destructor",
+        "Main",
+        "Friend function"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is correct for creating an object?",
+      "options": [
+        "Student();",
+        "Student s;",
+        "class Student;",
+        "object Student;"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "An array of objects means:",
+      "options": [
+        "Many variables",
+        "Collection of objects of the same class",
+        "Collection of functions",
+        "Collection of pointers"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement declares an array of 5 objects?",
+      "options": [
+        "Student s(5);",
+        "Student s[5];",
+        "Student[5] s;",
+        "object Student[5];"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Objects can be passed to functions:",
+      "options": [
+        "Only by value",
+        "Only by reference",
+        "Both by value and by reference",
+        "Cannot be passed"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which method avoids copying an object while passing it to a function?",
+      "options": [
+        "Pass by value",
+        "Pass by reference",
+        "Pass by copy constructor",
+        "Pass by pointer only"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is used to access members through a pointer to an object?",
+      "options": [
+        ".",
+        "::",
+        "->",
+        "*"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which member is common to all objects of a class?",
+      "options": [
+        "Local variable",
+        "Static data member",
+        "Constructor",
+        "Parameter"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function cannot be called using an object?",
+      "options": [
+        "Static member function",
+        "Constructor",
+        "Destructor",
+        "Main function"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which feature allows data hiding in C++?",
+      "options": [
+        "Objects",
+        "Classes with private members",
+        "Arrays",
+        "Loops"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is not a member function?",
+      "options": [
+        "Constructor",
+        "Destructor",
+        "Friend function",
+        "Inline function"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which OOP concept combines data and functions into a single unit?",
+      "options": [
+        "Inheritance",
+        "Encapsulation",
+        "Polymorphism",
+        "Abstraction"
+      ],
+      "answer": 1
+    }
+  ],
+  "unit3": [
+    {
+      "type": "mcq",
+      "q": "Which type of inheritance has one base class and one derived class?",
+      "options": [
+        "Multiple",
+        "Single",
+        "Hierarchical",
+        "Hybrid"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which inheritance allows a class to inherit from more than one base class?",
+      "options": [
+        "Single",
+        "Multilevel",
+        "Multiple",
+        "Hierarchical"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which inheritance forms a chain of inheritance?",
+      "options": [
+        "Multilevel",
+        "Hybrid",
+        "Multiple",
+        "Single"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "One base class with many derived classes is called?",
+      "options": [
+        "Hybrid",
+        "Hierarchical",
+        "Multiple",
+        "Multilevel"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Hybrid inheritance is a combination of?",
+      "options": [
+        "Two or more inheritance types",
+        "Loops",
+        "Arrays",
+        "Pointers"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword specifies public inheritance?",
+      "options": [
+        "extends",
+        "public",
+        "inherit",
+        "using"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which concept promotes code reusability?",
+      "options": [
+        "Inheritance",
+        "Function",
+        "Loop",
+        "Pointer"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Compile-time polymorphism is achieved using?",
+      "options": [
+        "Virtual functions",
+        "Function overloading",
+        "Pointers",
+        "Abstract class"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Function overloading means?",
+      "options": [
+        "Same function name, different parameters",
+        "Different names",
+        "Same parameters",
+        "Friend only"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Operator overloading gives?",
+      "options": [
+        "New meaning to operators",
+        "Removes operators",
+        "Deletes objects",
+        "Hides functions"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator cannot generally be overloaded?",
+      "options": [
+        "+",
+        "-",
+        "::",
+        "*"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Unary operators operate on?",
+      "options": [
+        "One operand",
+        "Two operands",
+        "Three operands",
+        "Four operands"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Binary operators operate on?",
+      "options": [
+        "One operand",
+        "Two operands",
+        "Three operands",
+        "None"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword declares a friend function?",
+      "options": [
+        "public",
+        "private",
+        "friend",
+        "virtual"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Friend functions are?",
+      "options": [
+        "Members",
+        "Non-member functions",
+        "Constructors",
+        "Destructors"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which inheritance may cause ambiguity?",
+      "options": [
+        "Single",
+        "Multiple",
+        "Hierarchical",
+        "Multilevel"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which inheritance problem is solved using virtual base class?",
+      "options": [
+        "Diamond problem",
+        "Overflow",
+        "Underflow",
+        "Deadlock"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Overloading depends on?",
+      "options": [
+        "Return type only",
+        "Parameter list",
+        "Variable names",
+        "Access specifier"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which is NOT compile-time polymorphism?",
+      "options": [
+        "Function overloading",
+        "Operator overloading",
+        "Virtual function",
+        "Constructor overloading"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is commonly overloaded for stream output?",
+      "options": [
+        "<<",
+        ">>",
+        "%",
+        "&&"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tf",
+      "q": "A derived class can access public members of the base class.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tf",
+      "q": "Function overloading is runtime polymorphism.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tf",
+      "q": "Friend functions can access private members.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "tf",
+      "q": "Multiple inheritance always avoids ambiguity.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "tf",
+      "q": "Operator overloading improves readability.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "fill",
+      "q": "__________ inheritance has one base class and many derived classes.",
+      "answerText": "Hierarchical"
+    },
+    {
+      "type": "fill",
+      "q": "Compile-time polymorphism includes function and __________ overloading.",
+      "answerText": "operator"
+    },
+    {
+      "type": "fill",
+      "q": "The keyword used to declare a friend function is __________.",
+      "answerText": "friend"
+    },
+    {
+      "type": "fill",
+      "q": "A __________ operator works on one operand.",
+      "answerText": "unary"
+    },
+    {
+      "type": "fill",
+      "q": "A class that inherits another class is called a __________ class.",
+      "answerText": "derived"
+    }
+  ]
+}

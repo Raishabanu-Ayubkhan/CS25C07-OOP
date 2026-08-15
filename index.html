@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CS25C07 Object Oriented Programming – Anna University Regulation 2025 learning resources, notes, questions, quizzes, lab exercises and university question papers.">
+<title>CS25C07 – Object Oriented Programming | RB Coding School</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#home" aria-label="RB Coding School home">
+      <span class="brand-mark">RB</span>
+      <span><strong>RB Coding School</strong><small>CS25C07 · OOP</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#units">Units</a>
+      <a href="#lab">Lab</a>
+      <a href="#papers">Question Papers</a>
+      <a href="#references">References</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+  </div>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">ANNA UNIVERSITY · REGULATION 2025</span>
+      <h1>CS25C07<br><span>Object Oriented Programming</span></h1>
+      <p class="hero-text">A focused collection of theory notes, question banks, quizzes, C++ lab exercises and university question papers.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#units">Explore Units</a>
+        <a class="btn secondary" href="#lab">View Lab Exercises</a>
+      </div>
+      <div class="stats">
+        <div><b>3</b><span>Units available</span></div>
+        <div><b>90</b><span>Quiz questions</span></div>
+        <div><b>6</b><span>Lab exercises available</span></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="code-top"><span></span><span></span><span></span></div>
+      <pre><code>class Student {
+private:
+    int rollNo;
+
+public:
+    Student(int r) : rollNo(r) {}
+    void display() {
+        cout &lt;&lt; rollNo;
+    }
+};</code></pre>
+      <div class="hero-note">Learn the concept → study the notes → practice questions → test yourself → code it.</div>
+    </div>
+  </div>
+</section>
+
+<section class="quick container">
+  <a href="#units"><span>📚</span><div><b>Theory Notes</b><small>Units I–III</small></div></a>
+  <a href="#quizzes"><span>🧠</span><div><b>Interactive Quizzes</b><small>30 questions per unit</small></div></a>
+  <a href="#lab"><span>💻</span><div><b>Lab Exercises</b><small>Aim · Algorithm · Program · Output</small></div></a>
+  <a href="#papers"><span>📝</span><div><b>University Papers</b><small>CS25C07 question papers</small></div></a>
+</section>
+
+<section id="units" class="section container">
+  <div class="section-heading"><span class="eyebrow">THEORY</span><h2>Course Units</h2><p>Download the notes and question resources for each available unit.</p></div>
+  <div class="unit-grid">
+    <article class="unit-card unit1">
+      <div class="unit-number">01</div><span class="tag">FOUNDATION</span>
+      <h3>Principles of Object-Oriented Programming</h3>
+      <p>OOP principles, C++ structure, tokens, data types, operators, type conversion, namespaces, control flow and loops.</p>
+      <div class="resource-list">
+        <a href="resources/unit1/Unit-I-Notes.pdf">📖 Notes <span>PDF</span></a>
+        <a href="resources/unit1/Unit-I-3-Mark-Questions.pdf">📝 3-Mark Questions <span>PDF</span></a>
+        <a href="resources/unit1/Unit-I-12-Mark-Questions.pdf">🎯 12-Mark Questions <span>PDF</span></a>
+        <a href="#quizzes" data-quiz="unit1">🧠 Take Unit I Quiz <span>30 Q</span></a>
+      </div>
+    </article>
+    <article class="unit-card unit2">
+      <div class="unit-number">02</div><span class="tag">CLASSES & OBJECTS</span>
+      <h3>Classes and Objects</h3>
+      <p>Abstraction, classes and objects, constructors, destructors, inline and friend functions, arrays of objects and static members.</p>
+      <div class="resource-list">
+        <a href="resources/unit2/Unit-II-Notes.pdf">📖 Notes <span>PDF</span></a>
+        <a href="resources/unit2/Unit-II-3-Mark-Questions.pdf">📝 3-Mark Questions <span>PDF</span></a>
+        <a href="resources/unit2/Unit-II-12-Mark-Questions.pdf">🎯 12-Mark Questions <span>PDF</span></a>
+        <a href="#quizzes" data-quiz="unit2">🧠 Take Unit II Quiz <span>30 Q</span></a>
+      </div>
+    </article>
+    <article class="unit-card unit3">
+      <div class="unit-number">03</div><span class="tag">INHERITANCE & POLYMORPHISM</span>
+      <h3>Inheritance, Polymorphism & Operator Overloading</h3>
+      <p>Types of inheritance, compile-time and run-time polymorphism, function overloading and unary/binary operator overloading.</p>
+      <div class="resource-list">
+        <a href="resources/unit3/Unit-III-Notes.pdf">📖 Notes <span>PDF</span></a>
+        <a href="resources/unit3/Unit-III-3-Mark-Questions.pdf">📝 3-Mark Questions <span>PDF</span></a>
+        <a href="resources/unit3/Unit-III-12-Mark-Questions.pdf">🎯 12-Mark Questions <span>PDF</span></a>
+        <a href="#quizzes" data-quiz="unit3">🧠 Take Unit III Quiz <span>30 Q</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="quizzes" class="section alt">
+  <div class="container">
+    <div class="section-heading"><span class="eyebrow">PRACTICE</span><h2>Interactive Quizzes</h2><p>Choose a unit and test your understanding. Your score is shown instantly.</p></div>
+    <div class="quiz-picker">
+      <button class="quiz-tab active" data-quiz="unit1">Unit I</button>
+      <button class="quiz-tab" data-quiz="unit2">Unit II</button>
+      <button class="quiz-tab" data-quiz="unit3">Unit III</button>
+    </div>
+    <div class="quiz-box" id="quizBox">
+      <div class="quiz-head"><div><span id="quizUnit">Unit I</span><h3 id="quizTitle">Principles of OOP</h3></div><div class="score-pill" id="scorePill">0 / 30</div></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div id="questionArea"></div>
+      <div class="quiz-actions"><button class="btn secondary" id="prevBtn">Previous</button><button class="btn primary" id="nextBtn">Next</button></div>
+      <div class="quiz-result" id="quizResult" hidden></div>
+    </div>
+  </div>
+</section>
+
+<section id="lab" class="section container">
+  <div class="section-heading"><span class="eyebrow">PRACTICAL</span><h2>C++ Lab Exercises</h2><p>The public lab resource contains the practical exercises only—not the internal course-file administration pages.</p></div>
+  <div class="lab-layout">
+    <div class="lab-card">
+      <div class="lab-icon">💻</div>
+      <h3>CS25C07 OOP Lab Exercises</h3>
+      <p>Includes the practical exercises with Aim, Algorithm, Program, Output and Result.</p>
+      <a class="btn primary" href="resources/lab/CS25C07-OOP-Lab-Exercises.pdf" target="_blank">Open Lab Exercises</a>
+    </div>
+    <div class="exercise-list">
+      <div><b>01</b><span>Operators & Type Conversion</span></div>
+      <div><b>02</b><span>Conditional & Loop Statements</span></div>
+      <div><b>03</b><span>Inline & Friend Functions</span></div>
+      <div><b>04</b><span>Constructors & Destructors</span></div>
+      <div><b>05</b><span>Inheritance and its Types</span></div>
+      <div><b>06</b><span>Friend Function & Operator Overloading</span></div>
+      <div class="coming-small">Exercises 7–12 will be added later.</div>
+    </div>
+  </div>
+</section>
+
+<section id="papers" class="section alt">
+  <div class="container">
+    <div class="section-heading"><span class="eyebrow">EXAM PREPARATION</span><h2>University Question Papers</h2><p>Kept separate from the unit notes for quick exam practice.</p></div>
+    <div class="paper-card">
+      <div class="paper-icon">📄</div><div><span class="tag">APRIL / MAY 2026</span><h3>CS25C07 – Object Oriented Programming</h3><p>Anna University · Regulation 2025 · University question paper</p></div>
+      <a class="btn primary" href="resources/university/CS25C07-April-May-2026-Question-Paper.pdf" target="_blank">Open Paper</a>
+    </div>
+    <div class="coming">More university question papers can be added here later.</div>
+  </div>
+</section>
+
+<section id="references" class="section container">
+  <div class="section-heading"><span class="eyebrow">REFERENCE</span><h2>Recommended Books</h2><p>Reference books used for learning and preparation. Copyrighted book PDFs are not redistributed here.</p></div>
+  <div class="reference-grid">
+    <div class="reference-card"><span>📕</span><h3>A First Book of C++</h3><p>Gary Bronson</p></div>
+    <div class="reference-card"><span>📘</span><h3>C++20 for Programmers</h3><p>Paul Deitel & Harvey Deitel</p></div>
+    <div class="reference-card"><span>📗</span><h3>Object Oriented Programming with C++</h3><p>E. Balagurusamy</p></div>
+  </div>
+</section>
+
+<section class="section closing"><div class="container"><div class="closing-card"><span class="eyebrow">MORE COMING SOON</span><h2>Units IV–VI will be added later.</h2><p>The website structure is ready. New units, questions and lab exercises can be added without redesigning the site.</p></div></div></section>
+</main>
+
+<footer><div class="container footer-wrap"><div><strong>RB Coding School</strong><p>CS25C07 – Object Oriented Programming · Anna University Regulation 2025</p></div><div><a href="#home">Back to top ↑</a></div></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
