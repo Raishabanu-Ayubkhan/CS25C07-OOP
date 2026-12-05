@@ -914,5 +914,968 @@
       "q": "A class that inherits another class is called a __________ class.",
       "answerText": "derived"
     }
+  ],
+  "unit4": [
+    {
+      "type": "mcq",
+      "q": "Which operator is used to obtain the address of a variable?  [Bloom: Remember]",
+      "options": [
+        "*",
+        "&",
+        "->",
+        "%"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What does the expression *p represent when p is a pointer?  [Bloom: Understand]",
+      "options": [
+        "Address stored in p",
+        "Address of p",
+        "Value at the address stored in p",
+        "Size of p"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "If int a[5]={10,20,30,40,50}; and int *p=a;, what is the value of *p initially?  [Bloom: Understand]",
+      "options": [
+        "0",
+        "10",
+        "20",
+        "Address of a"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "For an integer array, what happens when p++ is performed on a pointer p?  [Bloom: Understand]",
+      "options": [
+        "It moves to the previous byte",
+        "It moves to the next integer element",
+        "It changes the pointed value",
+        "It becomes NULL"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "If p1=&a[0] and p2=&a[3] for the same array, what is p2-p1?  [Bloom: Apply]",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement correctly assigns the address of variable age to pointer p?  [Bloom: Apply]",
+      "options": [
+        "p=age;",
+        "*p=age;",
+        "p=&age;",
+        "&p=age;"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "In the this-pointer program, what does this->age refer to?  [Bloom: Understand]",
+      "options": [
+        "The local parameter age",
+        "The current object's age data member",
+        "A static variable",
+        "The address of the class"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What does return *this; return from getdata() in the method-chaining example?  [Bloom: Understand]",
+      "options": [
+        "A new object",
+        "The current object by value",
+        "The current object referred to by the member function",
+        "The address of the class"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "What is the output of b.getdata(20).display(); when display() prints age?  [Bloom: Apply]\nclass base\n{\npublic:\nint age;\nbase& getdata(int age)\n{\nthis->age = age;\nreturn *this;\n}\nvoid display()\n{\ncout << age;\n}\n};\nint main()\n{\nbase b;\nb.getdata(20).display();\nreturn 0;\n}",
+      "options": [
+        "0",
+        "10",
+        "20",
+        "Address of b"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Why can b.getdata(10).display() be written as one statement?  [Bloom: Analyze]",
+      "options": [
+        "getdata() returns the current object by reference",
+        "display() is static",
+        "b is a pointer",
+        "C++ automatically combines all functions"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "In the base/derived program without virtual, b points to a dog object. What does b->sound() call?  [Bloom: Apply]",
+      "options": [
+        "dog::sound()",
+        "base::sound()",
+        "Both functions",
+        "No function"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "In the same program, what does d.sound() call when d is a dog object?  [Bloom: Apply]",
+      "options": [
+        "base::sound()",
+        "dog::sound()",
+        "cat::sound()",
+        "No function"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is essential for runtime polymorphism in the classroom examples?  [Bloom: Remember]",
+      "options": [
+        "static",
+        "friend",
+        "virtual",
+        "inline"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "In the runtime polymorphism example, if\nDog d  where Dog is derived class and d is object of Dog\nbase *b=&d and sound() is virtual in base class, which version executes?  [Bloom: Apply]",
+      "options": [
+        "base::sound()",
+        "dog::sound()",
+        "cat::sound()",
+        "Neither"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is the main purpose of a virtual function?  [Bloom: Understand]",
+      "options": [
+        "To allocate memory dynamically",
+        "To enable runtime selection of an overridden function",
+        "To prevent inheritance",
+        "To create a pointer"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "A base pointer refers to a dog object. sound() is virtual in base and overridden in dog. Which factor determines the function selected by b->sound()?  [Bloom: Analyze]",
+      "options": [
+        "The actual object at runtime",
+        "The variable name b",
+        "The size of the pointer",
+        "The order of include statements"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "In the late-binding program, why does b->sound() print derived class sound rather than base class. [Bloom: Analyze]",
+      "options": [
+        "sound() is non-virtual",
+        "sound() is virtual and b refers to a dog object",
+        "b is a dog object",
+        "eat() is overloaded"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "In the late-binding program, why does b->eat() calls  base class eat function instead of derived class function?  [Bloom: Analyze]",
+      "options": [
+        "eat() is virtual",
+        "eat() is not virtual, so the base version is selected",
+        "dog has no eat() function",
+        "b does not point to dog"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which declaration makes sound() a pure virtual function?  [Bloom: Remember]",
+      "options": [
+        "virtual void sound();",
+        "void sound()=0;",
+        "virtual void sound()=0;",
+        "pure void sound();"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "What happens to a class that contains at least one pure virtual function?  [Bloom: Understand]",
+      "options": [
+        "It becomes a friend class",
+        "It becomes an abstract class",
+        "It becomes a derived class automatically",
+        "It becomes a template"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement about an abstract class is correct?  [Bloom: Understand]",
+      "options": [
+        "An object can always be created directly",
+        "It cannot be instantiated directly",
+        "It cannot have member functions",
+        "It cannot be inherited"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "In the pure virtual function example, why is a=&d valid when *a is base class pointer and d is derived class object?  [Bloom: Apply]",
+      "options": [
+        "A base-class pointer can point to a derived-class object",
+        "d is converted into an integer",
+        "a becomes a derived object",
+        "Pure virtual functions prevent inheritance"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Why is a virtual destructor useful in a base class?  [Bloom: Understand]",
+      "options": [
+        "It prevents constructors from running",
+        "It ensures correct derived-class destruction through a base pointer",
+        "It makes all functions pure virtual",
+        "It prevents inheritance"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "In the corrected virtual-destructor example, what is the destruction order for a local derived object?  [Bloom: Apply]",
+      "options": [
+        "Base then derived",
+        "Derived then base",
+        "Base only",
+        "Derived only"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which inheritance declaration represents virtual inheritance in the following example?  [Bloom: Remember]",
+      "options": [
+        "class B : public A",
+        "class B : virtual public A",
+        "class B : private A",
+        "class B : static public A"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What problem does virtual inheritance primarily solve in the A-B-C-D hierarchy?  [Bloom: Understand]",
+      "options": [
+        "Pointer arithmetic",
+        "Diamond problem caused by duplicate base-class inheritance",
+        "Function overloading",
+        "Array traversal"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "In the virtual base class example, B and C both virtually inherit A and D inherits from B and C. What is the key benefit?  [Bloom: Analyze]",
+      "options": [
+        "D gets two separate A subobjects",
+        "D shares one common A base subobject",
+        "A is deleted automatically",
+        "B and C cannot have functions"
+      ],
+      "answer": 1
+    }
+  ],
+  "unit5": [
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to define a template in C++?",
+      "options": [
+        "generic",
+        "template",
+        "typename",
+        "define"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following can be used to declare a template type parameter?",
+      "options": [
+        "typename",
+        "type",
+        "datatype",
+        "define"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "What is the main purpose of a function template?",
+      "options": [
+        "To create multiple objects",
+        "To write a generic function",
+        "To handle exceptions",
+        "To allocate memory"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is the output of: template <typename T> T add(T a,T b){return a+b;} cout << add(5,3);",
+      "options": [
+        "5",
+        "3",
+        "8",
+        "Error"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is used to create a generic class?",
+      "options": [
+        "Function template",
+        "Class template",
+        "Friend function",
+        "Virtual function"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement correctly declares a class template?",
+      "options": [
+        "class<T> Test",
+        "template <class T> class Test",
+        "class Test<T>",
+        "template Test<class T>"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is the advantage of templates?",
+      "options": [
+        "Code duplication",
+        "Code reusability",
+        "Slower execution only",
+        "Prevents functions"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Can a function template be overloaded?",
+      "options": [
+        "Yes",
+        "No",
+        "Only in Java",
+        "Only with classes"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which concept allows multiple functions with the same name but different parameter lists?",
+      "options": [
+        "Encapsulation",
+        "Inheritance",
+        "Function overloading",
+        "Abstraction"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which header file is required for std::string?",
+      "options": [
+        "<string>",
+        "<cstring>",
+        "<iostream> only",
+        "<character>"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which class is used to represent strings in C++ STL?",
+      "options": [
+        "String",
+        "str",
+        "std::string",
+        "character"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which function returns the number of characters in a string?",
+      "options": [
+        "count()",
+        "length()",
+        "sizeOf()",
+        "charCount()"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is the output? string s = \"Hello\"; cout << s.size();",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "Error"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is commonly used to concatenate two strings?",
+      "options": [
+        "*",
+        "+",
+        "&",
+        "%"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is an iterator?",
+      "options": [
+        "A data type for storing integers",
+        "An object used to traverse elements of a container",
+        "A function for sorting",
+        "A type of exception"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function returns an iterator pointing to the first element?",
+      "options": [
+        "start()",
+        "first()",
+        "begin()",
+        "frontIterator()"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which function returns an iterator representing the position after the last element?",
+      "options": [
+        "last()",
+        "end()",
+        "finish()",
+        "back()"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What does *it represent when it is a valid iterator?",
+      "options": [
+        "Address of iterator",
+        "Value of the element pointed to by iterator",
+        "Size of container",
+        "Next iterator"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which header is commonly used for unordered_map?",
+      "options": [
+        "<map>",
+        "<hash>",
+        "<unordered_map>",
+        "<hashtable>"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which data structure stores key-value pairs using hashing?",
+      "options": [
+        "vector",
+        "stack",
+        "unordered_map",
+        "array"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which operation is generally expected to have average O(1) complexity in an unordered_map?",
+      "options": [
+        "Searching by key",
+        "Sorting",
+        "Reversing",
+        "Binary searching"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which stream is used for standard output?",
+      "options": [
+        "cin",
+        "cout",
+        "cerr",
+        "clog"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which stream is used for standard input?",
+      "options": [
+        "cout",
+        "cin",
+        "cerr",
+        "ofstream"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which class is used to write data to a file?",
+      "options": [
+        "ifstream",
+        "ofstream",
+        "fstreamin",
+        "fileout"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which class is used to read data from a file?",
+      "options": [
+        "ifstream",
+        "ofstream",
+        "readstream",
+        "istreamfile"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to begin exception handling?",
+      "options": [
+        "try",
+        "throw",
+        "catch",
+        "exception"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to generate an exception?",
+      "options": [
+        "try",
+        "catch",
+        "throw",
+        "error"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which keyword is used to handle an exception?",
+      "options": [
+        "handle",
+        "catch",
+        "except",
+        "error"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What happens when an exception is thrown?",
+      "options": [
+        "Program always terminates immediately",
+        "Control is transferred to a matching catch block",
+        "Compiler restarts the program",
+        "Exception is ignored"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is the output? try { throw 10; } catch(int x) { cout << x; }",
+      "options": [
+        "0",
+        "10",
+        "Error",
+        "Nothing"
+      ],
+      "answer": 1
+    }
+  ],
+  "unit6": [
+    {
+      "type": "mcq",
+      "q": "Which header file is required for file handling in C++?",
+      "options": [
+        "<iostream>",
+        "<fstream>",
+        "<stdio.h>",
+        "<file.h>"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which class is used to write data to a file?",
+      "options": [
+        "ifstream",
+        "ofstream",
+        "fstream",
+        "iostream"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which class is primarily used to read data from a file?",
+      "options": [
+        "ofstream",
+        "ifstream",
+        "fstream",
+        "ostream"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which class supports both reading and writing files?",
+      "options": [
+        "ifstream",
+        "ofstream",
+        "fstream",
+        "istream"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is commonly used for formatted input?",
+      "options": [
+        "<<",
+        ">>",
+        "==",
+        "::"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which operator is commonly used for formatted output?",
+      "options": [
+        ">>",
+        "<<",
+        "->",
+        "&"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function is used to open a file?",
+      "options": [
+        "start()",
+        "open()",
+        "fileopen()",
+        "begin()"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function is used to close a file?",
+      "options": [
+        "end()",
+        "stop()",
+        "close()",
+        "terminate()"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which file mode opens a file for reading?",
+      "options": [
+        "ios::out",
+        "ios::app",
+        "ios::in",
+        "ios::binary"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which file mode opens a file for writing?",
+      "options": [
+        "ios::in",
+        "ios::out",
+        "ios::app",
+        "ios::ate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What is the purpose of ios::app?",
+      "options": [
+        "Read only",
+        "Delete the file",
+        "Append data at the end of the file",
+        "Read binary data"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which mode opens a file in binary mode?",
+      "options": [
+        "ios::bin",
+        "ios::binary",
+        "ios::byte",
+        "ios::raw"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "What happens when a file is opened using ios::out and the file already exists?",
+      "options": [
+        "Data is normally overwritten",
+        "Data is automatically appended",
+        "File becomes read-only",
+        "Program terminates"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which function checks whether the end-of-file condition has occurred?",
+      "options": [
+        "eof()",
+        "end()",
+        "isend()",
+        "eofile()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which function checks whether a file stream has encountered a failure?",
+      "options": [
+        "fail()",
+        "error()",
+        "check()",
+        "failure()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which function checks whether a stream is in a good state?",
+      "options": [
+        "good()",
+        "valid()",
+        "correct()",
+        "success()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which function checks whether a serious input/output error has occurred?",
+      "options": [
+        "fail()",
+        "bad()",
+        "error()",
+        "wrong()"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function can be used to read a single character from a file?",
+      "options": [
+        "get()",
+        "readchar()",
+        "scan()",
+        "character()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which function can be used to write a single character to a file?",
+      "options": [
+        "put()",
+        "writechar()",
+        "send()",
+        "insert()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which function is commonly used for unformatted input of a block of characters?",
+      "options": [
+        "read()",
+        "getline()",
+        "Both A and B",
+        "scan()"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which function reads a line of text including spaces?",
+      "options": [
+        "getline()",
+        "getword()",
+        "readline()",
+        "input()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is an example of formatted input?",
+      "options": [
+        "cin >> age;",
+        "cin.get(ch);",
+        "cin.getline(str, 50);",
+        "cin.read(buffer, 50);"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which of the following is an example of unformatted input?",
+      "options": [
+        "cin >> name;",
+        "cin >> age;",
+        "cin.get(ch);",
+        "cout << age;"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "mcq",
+      "q": "Which function changes the current position of the input file pointer?",
+      "options": [
+        "seekg()",
+        "seekp()",
+        "moveg()",
+        "goto()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which function changes the current position of the output file pointer?",
+      "options": [
+        "seekg()",
+        "seekp()",
+        "move()",
+        "putpos()"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function returns the current position of the input pointer?",
+      "options": [
+        "tellp()",
+        "tellg()",
+        "getpos()",
+        "position()"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which function returns the current position of the output pointer?",
+      "options": [
+        "tellp()",
+        "tellg()",
+        "putpos()",
+        "position()"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "q": "Which statement is true about binary files?",
+      "options": [
+        "They always store data as human-readable characters",
+        "They store data in binary representation",
+        "They can contain only text",
+        "They cannot be read by C++"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Which type of file is generally human-readable using a text editor?",
+      "options": [
+        "Binary file",
+        "ASCII/Text file",
+        "Object file",
+        "Executable file"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "mcq",
+      "q": "Consider the following code:\nofstream fout(\"data.txt\");\nif (!fout) cout << \"File opening failed\";\nWhat is the purpose of the if condition?",
+      "options": [
+        "To close the file",
+        "To check whether file opening failed",
+        "To write data into the file",
+        "To delete the file"
+      ],
+      "answer": 1
+    }
   ]
 }

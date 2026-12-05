@@ -6,7 +6,14 @@ async function loadQuizData(){
   initQuiz();
 }
 let currentQuiz='unit1', current=0, answers=[], checked=false;
-const titles={unit1:['Unit I','Principles of OOP'],unit2:['Unit II','Classes and Objects'],unit3:['Unit III','Inheritance, Polymorphism & Operator Overloading']};
+const titles={
+  unit1:['Unit I','Principles of OOP'],
+  unit2:['Unit II','Classes and Objects'],
+  unit3:['Unit III','Inheritance, Polymorphism & Operator Overloading'],
+  unit4:['Unit IV','Pointers and Runtime Polymorphism'],
+  unit5:['Unit V','Templates and Exception Handling'],
+  unit6:['Unit VI','C++ Streams and File Handling']
+};
 function initQuiz(){
   document.querySelectorAll('[data-quiz]').forEach(el=>el.addEventListener('click',e=>{
     const q=e.currentTarget.dataset.quiz;

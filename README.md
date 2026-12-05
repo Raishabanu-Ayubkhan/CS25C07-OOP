@@ -5,11 +5,12 @@
 Public learning resource by **RB Coding School**.
 
 ## Included
-- Unit I, Unit II and Unit III notes
-- 3-mark question banks
-- 12-mark important questions
-- Interactive quizzes
+- Complete notes for Units I–VI
+- 3-mark question banks for Units I–VI
+- 12-mark important questions for Units I–III
+- Interactive quizzes for Units I–VI (177 questions)
 - C++ lab exercises currently available for Units I–III
+- Unit V complete C++ string-functions demonstration program
 - University question paper (April/May 2026)
 - Reference-book information (copyrighted book PDFs are not redistributed)
 
